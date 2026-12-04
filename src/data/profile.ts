@@ -9,9 +9,9 @@ export const profile = {
   phone: "+261 34 80 203 62",
   whatsappHref: "https://wa.me/261348020362",
   socials: {
-    github: "https://github.com/",
-    linkedin: "https://www.linkedin.com/in/nambinintsoa-nomena-nisiah",
-    linkedinLabel: "linkedin/nambinintsoa-nomena-nisiah",
+    github: "https://github.com/nisiah78",
+    linkedin: "https://www.linkedin.com/in/nisiah-nambinintsoa-nomena-0a5271110/",
+    linkedinLabel: "linkedin/nisiah-nambinintsoa-nomena",
   },
 } as const;
 
