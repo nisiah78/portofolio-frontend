@@ -8,11 +8,11 @@
     "contact": "kontakt"
   },
   "meta": {
-    "available": "offen für ausgewählte Freelance- und Festanstellungen"
+    "available": "offen für Full-Remote-Stellen & Aufträge · UTC+3"
   },
   "hero": {
-    "eyebrow": "senior fullstack Php / Symfony / Typescript entwickler · ai-driven developer",
-    "tagline": "Ich baue typisierte, skalierbare Web-Plattformen — End-to-End, von Symfony bis Next.js. AI-fluent, ich nutze KI, um bis zu 10x schneller bei höherer Qualität zu liefern.",
+    "eyebrow": "Senior Full Stack Engineer · PHP / Symfony · React / Next.js · TypeScript",
+    "tagline": "Ich bringe Produkte vom Datenmodell bis in die Produktion — Symfony- und Node.js-Backends, React- und Next.js-Frontends — für internationale SaaS-Teams.",
     "lead": "Ich konzipiere und entwickle robuste, typisierte, skalierbare Web-Plattformen – von Symfony- und PHP-Backends bis zu React- und Next.js-Frontends. 9 Jahre Produkte mit Teams in ganz Europa und darüber hinaus."
   },
   "cta": {
@@ -96,7 +96,7 @@
       ],
       "ai": [
         "Claude in Reichweite",
-        "Das Terminal, in dem ich mit Claude arbeite, um bis zu 10x schneller und besser zu liefern."
+        "Claude Code und Cursor gehören zu meinem Arbeitsalltag — sie helfen mir, schneller zu liefern, ohne bei der Qualität Abstriche zu machen."
       ],
       "infra": [
         "Netzwerk-Ecke",

@@ -235,6 +235,15 @@ export const stack: StackCategoryDef[] = [
             },
           },
           {
+            id: "nestjs",
+            label: "NestJS",
+            desc: {
+              en: "Structured Node.js APIs with modules, guards and DI.",
+              fr: "APIs Node.js structurées : modules, guards et injection de dépendances.",
+              de: "Strukturierte Node.js-APIs mit Modulen, Guards und DI.",
+            },
+          },
+          {
             id: "spring",
             label: "Java Spring Boot",
             desc: {
