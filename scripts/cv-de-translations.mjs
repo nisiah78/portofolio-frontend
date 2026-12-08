@@ -1,5 +1,10 @@
+import { topHtml } from "./cv-content.mjs";
+
 /** English → German replacements for the CV HTML template (longest keys first at runtime). */
 export const enToDe = {
+  // Header, profile, skills and recent experiences: generated from cv-content.mjs as one block.
+  [topHtml("en")]: topHtml("de"),
+
   // Header / positioning
   "Développeur fullstack Php / Symfony / Typescript / Java / AI-Driven Developper":
     "Développeur fullstack Php / Symfony / Typescript / Java / AI-Driven Developper",
