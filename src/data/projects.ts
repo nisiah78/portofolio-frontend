@@ -11,7 +11,19 @@ export type Project = {
   alt: string;
 };
 
-/** Experience / projects — chronological (newest first), per locale, from resume.md */
+const img = {
+  novity: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&q=80",
+  padel: "https://images.unsplash.com/photo-1612534847738-b3af9bc31f0c?w=640&q=80",
+  ubiweb: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&q=80",
+  unlocked: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=640&q=80",
+  kleap: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=640&q=80",
+  pulse: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=640&q=80",
+  levea: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=640&q=80",
+  ingenosya: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=640&q=80",
+  valueit: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=640&q=80",
+};
+
+/** Experience / projects — chronological (newest first), per locale. Facts from docs/addInfo.md and the CV. */
 export const projects: Record<Locale, Project[]> = {
   en: [
     {
@@ -20,11 +32,21 @@ export const projects: Record<Locale, Project[]> = {
       period: "Dec 2025 — now",
       role: "Senior PHP Engineer",
       description:
-        "All-in-one platform for organizations and associations — CRM, accounting and website management. Led code-base migration and optimization, AI-assisted workflows with Claude Code, new features, and async task monitoring.",
-      tags: ["symfony", "mysql", "redis", "docker", "aws"],
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&q=80",
+        "All-in-one platform used by about 10,000 organizations and associations (CRM, accounting, website). I upgraded two microservices, the main monolith and four internal SDKs from PHP 7 to 8 and Symfony 5 to 6/7. I also built an invoicing service in NestJS + Next.js with OCR and legally signed documents, and I maintain 7 finance and credit microservices (Spring Boot, Symfony, Vue.js).",
+      tags: ["symfony", "nestjs", "nextjs", "spring-boot", "mariadb"],
+      image: img.novity,
       alt: "Novity — CRM and business platform dashboard",
+    },
+    {
+      slug: "padel-now",
+      name: "Padel Now",
+      period: "Feb 2026 — Jul 2026",
+      role: "Full Stack Engineer, AI-assisted · freelance",
+      description:
+        "Padel tournament platform in France, fed with French Tennis Federation data, for players, referees and clubs. Delivered on a fixed-price, fixed-scope contract: the referee back-office (registrations, draws, court scheduling, payments), player sign-up with Stripe and wallet passes, a Supabase backend secured by 400+ row-level security policies, and Python/FastAPI scrapers.",
+      tags: ["nextjs", "supabase", "postgresql", "fastapi", "claude-code"],
+      image: img.padel,
+      alt: "Padel Now — padel racket on a court",
     },
     {
       slug: "ubiweb",
@@ -32,46 +54,42 @@ export const projects: Record<Locale, Project[]> = {
       period: "Dec 2023 — Dec 2025",
       role: "Senior PHP Engineer · freelance",
       description:
-        "Multi-tenant digital-marketing platform for SMEs. Micro-services and REST APIs, an AI service for automated review/email responses, 5 SDKs on Packagist, and real-time sync with Google, Meta, Yext and AWS. Cursor and Claude Code in the daily workflow.",
-      tags: ["symfony", "mongodb", "temporal", "openai", "redis"],
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&q=80",
+        "Multi-tenant digital-marketing SaaS for about 3,000 businesses. I designed the async platform on Temporal + RoadRunner: 20 parent workflows, around 48,000 runs a day and 1.5M a month, syncing Google Business Profile, Facebook, Instagram and Yext and sending timezone-aware notifications. I also extracted core domains into REST microservices and published 5 PHP SDKs on Packagist.",
+      tags: ["symfony", "temporal", "roadrunner", "mongodb", "openai"],
+      image: img.ubiweb,
       alt: "Ubiweb — digital marketing analytics platform",
     },
     {
       slug: "unlocked",
       name: "Unlocked GG",
       period: "Jan 2022 — Mar 2023",
-      role: "Fullstack Engineer · part-time",
+      role: "Full Stack Engineer · part-time",
       description:
-        "E-sports hosting platform (LoL, R6, Clash Royale, FIFA). Built the tournament engine with regression & classification, the React front-end, marketplace with Stripe, and streaming donation pots.",
-      tags: ["react", "typescript", "symfony", "stripe", "tailwind"],
-      image:
-        "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=640&q=80",
+        "E-sports tournament platform with 16 main tenants running national and international competitions across Europe (LoL, R6, Clash Royale, FIFA). I built the React/TypeScript/Redux front-end and Symfony / Node.js services: tournament matchmaking (regression and classification), a Stripe marketplace and a tipping module integrated with live streams.",
+      tags: ["react", "typescript", "nodejs", "symfony", "stripe"],
+      image: img.unlocked,
       alt: "Unlocked — e-sports tournament platform",
     },
     {
       slug: "kleap",
       name: "Kleap",
       period: "Jul 2020 — Jun 2025",
-      role: "Technical Lead · founding team, part-time",
+      role: "Technical Lead, team of 5 · founding team",
       description:
-        "AI-driven website builder. Led migration from headless WordPress to Next.js + Symfony, flexible page-render data model, multilingual translation micro-service, led a team of 5, and OPS across Gridpane, DigitalOcean and Vercel. Cursor as a core development tool.",
-      tags: ["nextjs", "react", "symfony", "openai", "tailwind"],
-      image:
-        "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=640&q=80",
+        "AI website builder hosting about 50,000 sites. I led a team of five and the migration from headless WordPress to Next.js + Symfony: much faster pages, data cut from about 75 GB to 25 GB, built-in tenant management and in-app editing. I also built the microservices (accounting, marketplace, translation…) and the AI content tools.",
+      tags: ["nextjs", "react", "symfony", "openai", "mastra"],
+      image: img.kleap,
       alt: "Kleap — AI website builder",
     },
     {
       slug: "pulse",
       name: "Pulse (Axian Group)",
       period: "Dec 2018 — Jan 2022",
-      role: "Fullstack Developer",
+      role: "Full Stack Developer",
       description:
-        "Local and regional web/mobile apps across Madagascar, Togo, Réunion and Comoros — Selfcare, Mbalik, Parasol, SimS, payment gateway and MVola proxies on Symfony, Spring Boot and Phalcon.",
-      tags: ["symfony", "spring-boot", "postgis", "soap", "java"],
-      image:
-        "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=640&q=80",
+        "Telecom and service apps for Madagascar, Togo, Réunion and the Comoros: Selfcare, Mbalik, Parasol and SimS on Symfony 2 → 4, a geolocated REST API with PostGIS, and a payment gateway in Java/Spring Boot behind WSO2.",
+      tags: ["symfony", "spring-boot", "postgis", "wso2", "java"],
+      image: img.pulse,
       alt: "Pulse — telecom and mobile selfcare platforms",
     },
     {
@@ -80,10 +98,9 @@ export const projects: Record<Locale, Project[]> = {
       period: "Dec 2018 — Mar 2019",
       role: "Symfony / React Developer · freelance, evenings",
       description:
-        "Online restaurant platform — freelance work in the evenings, alongside the full-time Pulse role. Maintained React storefronts, migrated Symfony 2.4 → 4, integrated Stripe payments and async order tracking with Urbantz.",
+        "Online ordering for restaurants in France, as an evening freelance alongside Pulse. I maintained the React storefronts, upgraded the backend from Symfony 2.4 to 4, and added Stripe payments with real-time order tracking through Urbantz.",
       tags: ["react", "symfony", "stripe", "urbantz"],
-      image:
-        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=640&q=80",
+      image: img.levea,
       alt: "Levea — online restaurant ordering platform",
     },
     {
@@ -92,10 +109,9 @@ export const projects: Record<Locale, Project[]> = {
       period: "Dec 2017 — Dec 2018",
       role: "PHP Developer",
       description:
-        "Built, maintained and SEO-optimized WordPress and CodeIgniter sites (Nounous2Paris, Nounous2Nantes, Henri Fraise).",
-      tags: ["wordpress", "codeigniter", "php", "seo"],
-      image:
-        "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=640&q=80",
+        "Built, maintained and optimized for search WordPress and CodeIgniter sites for French clients (Nounous2Paris, Nounous2Nantes, Henri Fraise).",
+      tags: ["php", "wordpress", "codeigniter", "seo"],
+      image: img.ingenosya,
       alt: "Ingenosya — WordPress and CodeIgniter web projects",
     },
     {
@@ -104,10 +120,9 @@ export const projects: Record<Locale, Project[]> = {
       period: "Sep 2017 — Dec 2017",
       role: "Java Developer",
       description:
-        "Created a Java/Groovy crawler plugin and maintained plugins and modules with Git versioning.",
+        "First role: built a Java/Groovy crawler plugin and maintained plugins and modules under Git.",
       tags: ["java", "groovy", "crawler", "git"],
-      image:
-        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=640&q=80",
+      image: img.valueit,
       alt: "ValueIT — Java crawler and plugin development",
     },
   ],
@@ -116,73 +131,78 @@ export const projects: Record<Locale, Project[]> = {
       slug: "novity",
       name: "Novity",
       period: "déc. 2025 — en cours",
-      role: "Développeur PHP Senior",
+      role: "Senior PHP Engineer",
       description:
-        "Plateforme tout-en-un pour organisations et associations — CRM, comptabilité et gestion de site web. Direction de la migration et de l'optimisation de la base de code, workflows assistés par IA avec Claude Code, nouvelles fonctionnalités et monitoring des tâches asynchrones.",
-      tags: ["symfony", "mysql", "redis", "docker", "aws"],
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&q=80",
-      alt: "Novity — tableau de bord de la plateforme CRM et métier",
+        "Plateforme tout-en-un utilisée par environ 10 000 organisations et associations (CRM, comptabilité, site web). J'ai migré deux microservices, le monolithe principal et quatre SDK internes de PHP 7 à 8 et de Symfony 5 à 6/7. J'ai aussi développé un service de facturation en NestJS + Next.js avec OCR et signature légale des documents, et je maintiens 7 microservices finance et crédit (Spring Boot, Symfony, Vue.js).",
+      tags: ["symfony", "nestjs", "nextjs", "spring-boot", "mariadb"],
+      image: img.novity,
+      alt: "Novity — tableau de bord CRM et gestion",
+    },
+    {
+      slug: "padel-now",
+      name: "Padel Now",
+      period: "févr. 2026 — juil. 2026",
+      role: "Full Stack Engineer, assisté par IA · freelance",
+      description:
+        "Plateforme de tournois de padel en France, alimentée par les données de la Fédération Française de Tennis, pour les joueurs, les juges-arbitres et les clubs. Livrée au forfait sur un cahier des charges : back-office juge-arbitre (inscriptions, tableaux, planning des terrains, paiements), inscription joueur avec Stripe et carte Wallet, backend Supabase sécurisé par plus de 400 politiques RLS, et scrapers Python/FastAPI.",
+      tags: ["nextjs", "supabase", "postgresql", "fastapi", "claude-code"],
+      image: img.padel,
+      alt: "Padel Now — raquette de padel sur un terrain",
     },
     {
       slug: "ubiweb",
       name: "Ubiweb",
       period: "déc. 2023 — déc. 2025",
-      role: "Développeur PHP Senior · freelance",
+      role: "Senior PHP Engineer · freelance",
       description:
-        "Plateforme de marketing digital multi-tenant pour PME. Micro-services et API REST, service IA pour réponses automatiques aux avis/emails, 5 SDKs sur Packagist et synchronisation temps réel avec Google, Meta, Yext et AWS. Cursor et Claude Code au quotidien.",
-      tags: ["symfony", "mongodb", "temporal", "openai", "redis"],
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&q=80",
-      alt: "Ubiweb — plateforme d'analyse marketing digital",
+        "SaaS de marketing digital multi-tenant pour environ 3 000 établissements. J'ai conçu la plateforme asynchrone sur Temporal + RoadRunner : 20 workflows parents, environ 48 000 exécutions par jour et 1,5 million par mois, pour synchroniser Google Business Profile, Facebook, Instagram et Yext et envoyer des notifications selon le fuseau horaire. J'ai aussi extrait des domaines métier en microservices REST et publié 5 SDK PHP sur Packagist.",
+      tags: ["symfony", "temporal", "roadrunner", "mongodb", "openai"],
+      image: img.ubiweb,
+      alt: "Ubiweb — plateforme d'analyse marketing",
     },
     {
       slug: "unlocked",
       name: "Unlocked GG",
       period: "janv. 2022 — mars 2023",
-      role: "Développeur Fullstack · temps partiel",
+      role: "Full Stack Engineer · temps partiel",
       description:
-        "Plateforme d'hébergement e-sport (LoL, R6, Clash Royale, FIFA). Conception du moteur de tournois avec régression et classification, du front-end React, de la marketplace avec Stripe, et des cagnottes de streaming.",
-      tags: ["react", "typescript", "symfony", "stripe", "tailwind"],
-      image:
-        "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=640&q=80",
+        "Plateforme de tournois e-sport avec 16 tenants principaux organisant des compétitions nationales et internationales en Europe (LoL, R6, Clash Royale, FIFA). J'ai développé le front-end React/TypeScript/Redux et des services Symfony / Node.js : matchmaking des tournois (régression et classification), une marketplace Stripe et un module de pourboires intégré aux streams.",
+      tags: ["react", "typescript", "nodejs", "symfony", "stripe"],
+      image: img.unlocked,
       alt: "Unlocked — plateforme de tournois e-sport",
     },
     {
       slug: "kleap",
       name: "Kleap",
       period: "juil. 2020 — juin 2025",
-      role: "Lead Technique · équipe fondateur, temps partiel",
+      role: "Lead technique, équipe de 5 · équipe fondatrice",
       description:
-        "Website builder piloté par l'IA. Direction de la migration d'un WordPress headless vers Next.js et Symfony, conception d'un modèle de données flexible pour le rendu des pages, micro-service de traduction multilingue, direction d'une équipe de 5, et OPS sur Gridpane, DigitalOcean et Vercel. Cursor comme outil de développement principal.",
-      tags: ["nextjs", "react", "symfony", "openai", "tailwind"],
-      image:
-        "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=640&q=80",
-      alt: "Kleap — website builder propulsé par l'IA",
+        "Website builder IA hébergeant environ 50 000 sites. J'ai encadré une équipe de cinq et mené la migration de WordPress headless vers Next.js + Symfony : pages bien plus rapides, données réduites d'environ 75 Go à 25 Go, gestion des tenants intégrée et édition directement dans l'app. J'ai aussi développé les microservices (comptabilité, marketplace, traduction…) et les outils de contenu IA.",
+      tags: ["nextjs", "react", "symfony", "openai", "mastra"],
+      image: img.kleap,
+      alt: "Kleap — website builder IA",
     },
     {
       slug: "pulse",
       name: "Pulse (Axian Group)",
       period: "déc. 2018 — janv. 2022",
-      role: "Développeur Fullstack",
+      role: "Développeur Full Stack",
       description:
-        "Applications web et mobile locales et régionales à Madagascar, au Togo, à La Réunion et aux Comores — Selfcare, Mbalik, Parasol, SimS, passerelle de paiement et proxys MVola sur Symfony, Spring Boot et Phalcon.",
-      tags: ["symfony", "spring-boot", "postgis", "soap", "java"],
-      image:
-        "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=640&q=80",
-      alt: "Pulse — plateformes telecom et selfcare mobile",
+        "Applications télécom et services pour Madagascar, le Togo, La Réunion et les Comores : Selfcare, Mbalik, Parasol et SimS sous Symfony 2 → 4, une API REST géolocalisée avec PostGIS, et une passerelle de paiement en Java/Spring Boot derrière WSO2.",
+      tags: ["symfony", "spring-boot", "postgis", "wso2", "java"],
+      image: img.pulse,
+      alt: "Pulse — plateformes télécom et selfcare mobile",
     },
     {
       slug: "levea",
       name: "Levea",
       period: "déc. 2018 — mars 2019",
-      role: "Développeur Symfony / React · freelance, soirées",
+      role: "Développeur Symfony / React · freelance, en soirée",
       description:
-        "Plateforme de restauration en ligne — mission freelance en soirée, en parallèle du poste à temps plein chez Pulse. Maintenance des vitrines React, migration de Symfony 2.4 vers 4, intégration des paiements Stripe et du suivi asynchrone des commandes avec Urbantz.",
+        "Commande en ligne pour des restaurants en France, en freelance le soir en parallèle de Pulse. J'ai maintenu les vitrines React, migré le backend de Symfony 2.4 à 4, et ajouté le paiement Stripe avec le suivi des commandes en temps réel via Urbantz.",
       tags: ["react", "symfony", "stripe", "urbantz"],
-      image:
-        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=640&q=80",
-      alt: "Levea — plateforme de commande de restauration en ligne",
+      image: img.levea,
+      alt: "Levea — plateforme de commande pour restaurants",
     },
     {
       slug: "ingenosya",
@@ -190,11 +210,10 @@ export const projects: Record<Locale, Project[]> = {
       period: "déc. 2017 — déc. 2018",
       role: "Développeur PHP",
       description:
-        "Développement, maintenance et optimisation SEO de sites WordPress et CodeIgniter (Nounous2Paris, Nounous2Nantes, Henri Fraise).",
-      tags: ["wordpress", "codeigniter", "php", "seo"],
-      image:
-        "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=640&q=80",
-      alt: "Ingenosya — projets web WordPress et CodeIgniter",
+        "Développement, maintenance et référencement de sites WordPress et CodeIgniter pour des clients français (Nounous2Paris, Nounous2Nantes, Henri Fraise).",
+      tags: ["php", "wordpress", "codeigniter", "seo"],
+      image: img.ingenosya,
+      alt: "Ingenosya — projets WordPress et CodeIgniter",
     },
     {
       slug: "valueit",
@@ -202,10 +221,9 @@ export const projects: Record<Locale, Project[]> = {
       period: "sept. 2017 — déc. 2017",
       role: "Développeur Java",
       description:
-        "Création d'un plugin crawler en Java/Groovy et maintenance de plugins et modules avec versioning Git.",
+        "Premier poste : création d'un plugin de crawler en Java/Groovy et maintenance de plugins et modules sous Git.",
       tags: ["java", "groovy", "crawler", "git"],
-      image:
-        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=640&q=80",
+      image: img.valueit,
       alt: "ValueIT — crawler Java et développement de plugins",
     },
   ],
@@ -214,97 +232,100 @@ export const projects: Record<Locale, Project[]> = {
       slug: "novity",
       name: "Novity",
       period: "Dez. 2025 — heute",
-      role: "Senior PHP-Entwickler",
+      role: "Senior PHP Engineer",
       description:
-        "All-in-one-Plattform für Organisationen und Vereine — CRM, Buchhaltung und Website-Management. Leitung der Codebasis-Migration und -Optimierung, KI-gestützte Workflows mit Claude Code, neue Funktionen und Monitoring asynchroner Aufgaben.",
-      tags: ["symfony", "mysql", "redis", "docker", "aws"],
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&q=80",
-      alt: "Novity — Dashboard der CRM- und Business-Plattform",
+        "All-in-one-Plattform für rund 10.000 Organisationen und Vereine (CRM, Buchhaltung, Website). Ich habe zwei Microservices, den Haupt-Monolithen und vier interne SDKs von PHP 7 auf 8 und von Symfony 5 auf 6/7 migriert. Außerdem habe ich einen Rechnungsservice mit NestJS + Next.js, OCR und rechtsgültig signierten Dokumenten gebaut und betreue 7 Finanz- und Kredit-Microservices (Spring Boot, Symfony, Vue.js).",
+      tags: ["symfony", "nestjs", "nextjs", "spring-boot", "mariadb"],
+      image: img.novity,
+      alt: "Novity — CRM- und Business-Dashboard",
+    },
+    {
+      slug: "padel-now",
+      name: "Padel Now",
+      period: "Feb. 2026 — Juli 2026",
+      role: "Full Stack Engineer, KI-gestützt · Freelance",
+      description:
+        "Padel-Turnierplattform in Frankreich, gespeist mit Daten des französischen Tennisverbands, für Spieler, Turnierleiter und Clubs. Zum Festpreis nach Lastenheft geliefert: das Backoffice für Turnierleiter (Anmeldungen, Tableaus, Platzplanung, Zahlungen), die Spieleranmeldung mit Stripe und Wallet-Pass, ein Supabase-Backend mit über 400 Row-Level-Security-Policies sowie Python/FastAPI-Scraper.",
+      tags: ["nextjs", "supabase", "postgresql", "fastapi", "claude-code"],
+      image: img.padel,
+      alt: "Padel Now — Padelschläger auf dem Platz",
     },
     {
       slug: "ubiweb",
       name: "Ubiweb",
       period: "Dez. 2023 — Dez. 2025",
-      role: "Senior PHP-Entwickler · Freelance",
+      role: "Senior PHP Engineer · Freelance",
       description:
-        "Multi-Tenant-Plattform für digitales Marketing für KMUs. Microservices und REST-APIs, ein KI-Service für automatisierte Bewertungs-/E-Mail-Antworten, 5 SDKs auf Packagist und Echtzeit-Synchronisation mit Google, Meta, Yext und AWS. Cursor und Claude Code im täglichen Workflow.",
-      tags: ["symfony", "mongodb", "temporal", "openai", "redis"],
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&q=80",
-      alt: "Ubiweb — Plattform für digitale Marketinganalyse",
+        "Multi-Tenant-SaaS für digitales Marketing mit rund 3.000 Betrieben. Ich habe die asynchrone Plattform auf Temporal + RoadRunner entworfen: 20 Parent-Workflows, etwa 48.000 Ausführungen pro Tag und 1,5 Mio. pro Monat, die Google Business Profile, Facebook, Instagram und Yext synchronisieren und zeitzonenbasierte Benachrichtigungen versenden. Außerdem habe ich Kerndomänen in REST-Microservices ausgelagert und 5 PHP-SDKs auf Packagist veröffentlicht.",
+      tags: ["symfony", "temporal", "roadrunner", "mongodb", "openai"],
+      image: img.ubiweb,
+      alt: "Ubiweb — Marketing-Analytics-Plattform",
     },
     {
       slug: "unlocked",
       name: "Unlocked GG",
       period: "Jan. 2022 — März 2023",
-      role: "Fullstack-Entwickler · Teilzeit",
+      role: "Full Stack Engineer · Teilzeit",
       description:
-        "E-Sport-Hosting-Plattform (LoL, R6, Clash Royale, FIFA). Entwicklung der Turnier-Engine mit Regression und Klassifikation, des React-Frontends, des Marketplace mit Stripe und der Streaming-Spendentöpfe.",
-      tags: ["react", "typescript", "symfony", "stripe", "tailwind"],
-      image:
-        "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=640&q=80",
+        "E-Sport-Turnierplattform mit 16 Haupt-Tenants, die nationale und internationale Wettbewerbe in Europa ausrichten (LoL, R6, Clash Royale, FIFA). Ich habe das React/TypeScript/Redux-Frontend und Symfony- / Node.js-Services gebaut: Turnier-Matchmaking (Regression und Klassifikation), einen Stripe-Marktplatz und ein in Streams integriertes Trinkgeld-Modul.",
+      tags: ["react", "typescript", "nodejs", "symfony", "stripe"],
+      image: img.unlocked,
       alt: "Unlocked — E-Sport-Turnierplattform",
     },
     {
       slug: "kleap",
       name: "Kleap",
       period: "Juli 2020 — Juni 2025",
-      role: "Technical Lead · Gründungsteam, Teilzeit",
+      role: "Technical Lead, 5er-Team · Gründungsteam",
       description:
-        "KI-gestützter Website-Builder. Leitung der Migration von headless WordPress zu Next.js + Symfony, flexibles Datenmodell für das Seiten-Rendering, mehrsprachiger Übersetzungs-Microservice, Leitung eines 5-köpfigen Teams, und OPS über Gridpane, DigitalOcean und Vercel. Cursor als zentrales Entwicklungstool.",
-      tags: ["nextjs", "react", "symfony", "openai", "tailwind"],
-      image:
-        "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=640&q=80",
-      alt: "Kleap — KI-gestützter Website-Builder",
+        "KI-Website-Builder mit rund 50.000 Websites. Ich habe ein Team von fünf Personen und die Migration von Headless-WordPress zu Next.js + Symfony geleitet: deutlich schnellere Seiten, Daten von etwa 75 GB auf 25 GB reduziert, integrierte Tenant-Verwaltung und Bearbeitung direkt in der App. Außerdem habe ich die Microservices (Buchhaltung, Marktplatz, Übersetzung…) und die KI-Content-Tools gebaut.",
+      tags: ["nextjs", "react", "symfony", "openai", "mastra"],
+      image: img.kleap,
+      alt: "Kleap — KI-Website-Builder",
     },
     {
       slug: "pulse",
       name: "Pulse (Axian Group)",
       period: "Dez. 2018 — Jan. 2022",
-      role: "Fullstack-Entwickler",
+      role: "Full Stack Developer",
       description:
-        "Lokale und regionale Web-/Mobile-Apps in Madagaskar, Togo, Réunion und den Komoren — Selfcare, Mbalik, Parasol, SimS, Payment Gateway und MVola-Proxys auf Symfony, Spring Boot und Phalcon.",
-      tags: ["symfony", "spring-boot", "postgis", "soap", "java"],
-      image:
-        "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=640&q=80",
+        "Telekom- und Service-Apps für Madagaskar, Togo, Réunion und die Komoren: Selfcare, Mbalik, Parasol und SimS auf Symfony 2 → 4, eine geolokalisierte REST-API mit PostGIS und ein Payment-Gateway in Java/Spring Boot hinter WSO2.",
+      tags: ["symfony", "spring-boot", "postgis", "wso2", "java"],
+      image: img.pulse,
       alt: "Pulse — Telekom- und Mobile-Selfcare-Plattformen",
     },
     {
       slug: "levea",
       name: "Levea",
       period: "Dez. 2018 — März 2019",
-      role: "Symfony-/React-Entwickler · Freelance, abends",
+      role: "Symfony / React Developer · Freelance, abends",
       description:
-        "Online-Restaurant-Plattform — abendliche Freelance-Tätigkeit parallel zur Vollzeitstelle bei Pulse. Wartung der React-Storefronts, Migration von Symfony 2.4 auf 4, Integration von Stripe-Zahlungen und asynchronem Bestell-Tracking mit Urbantz.",
+        "Online-Bestellungen für Restaurants in Frankreich, als abendliche Freelance-Tätigkeit neben Pulse. Ich habe die React-Storefronts gepflegt, das Backend von Symfony 2.4 auf 4 migriert und Stripe-Zahlungen mit Echtzeit-Bestellverfolgung über Urbantz eingebaut.",
       tags: ["react", "symfony", "stripe", "urbantz"],
-      image:
-        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=640&q=80",
+      image: img.levea,
       alt: "Levea — Online-Bestellplattform für Restaurants",
     },
     {
       slug: "ingenosya",
       name: "Ingenosya",
       period: "Dez. 2017 — Dez. 2018",
-      role: "PHP-Entwickler",
+      role: "PHP Developer",
       description:
-        "Entwicklung, Wartung und SEO-Optimierung von WordPress- und CodeIgniter-Websites (Nounous2Paris, Nounous2Nantes, Henri Fraise).",
-      tags: ["wordpress", "codeigniter", "php", "seo"],
-      image:
-        "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=640&q=80",
-      alt: "Ingenosya — WordPress- und CodeIgniter-Webprojekte",
+        "Entwicklung, Wartung und SEO-Optimierung von WordPress- und CodeIgniter-Websites für französische Kunden (Nounous2Paris, Nounous2Nantes, Henri Fraise).",
+      tags: ["php", "wordpress", "codeigniter", "seo"],
+      image: img.ingenosya,
+      alt: "Ingenosya — WordPress- und CodeIgniter-Projekte",
     },
     {
       slug: "valueit",
       name: "ValueIT",
       period: "Sept. 2017 — Dez. 2017",
-      role: "Java-Entwickler",
+      role: "Java Developer",
       description:
-        "Erstellung eines Java/Groovy-Crawler-Plugins sowie Wartung von Plugins und Modulen mit Git-Versionierung.",
+        "Erste Stelle: Entwicklung eines Crawler-Plugins in Java/Groovy und Wartung von Plugins und Modulen mit Git.",
       tags: ["java", "groovy", "crawler", "git"],
-      image:
-        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=640&q=80",
-      alt: "ValueIT — Java-Crawler- und Plugin-Entwicklung",
+      image: img.valueit,
+      alt: "ValueIT — Java-Crawler und Plugin-Entwicklung",
     },
   ],
 };

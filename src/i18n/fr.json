@@ -8,20 +8,21 @@
     "contact": "contact"
   },
   "meta": {
-    "available": "ouvert aux postes et missions en full remote · UTC+3"
+    "available": "ouvert aux missions freelance en full remote · UTC+3"
   },
   "hero": {
     "eyebrow": "Senior Full Stack Engineer · PHP / Symfony · React / Next.js · TypeScript",
     "tagline": "J'amène des produits du modèle de données jusqu'à la production — back-ends Symfony et Node.js, front-ends React et Next.js — pour des équipes SaaS internationales.",
-    "lead": "Je conçois et développe des plateformes web robustes, typées et évolutives — des back-ends Symfony et PHP aux front-ends React et Next.js. 9 ans à livrer des produits avec des équipes à travers l'Europe et au-delà."
+    "lead": "Senior Full Stack Engineer avec plus de 9 ans d'expérience sur des plateformes SaaS, des API et des systèmes distribués. Backend d'abord — PHP/Symfony, Node.js/NestJS, Temporal — avec React et Next.js côté front, et des fonctionnalités IA en production. Je travaille à distance depuis Madagascar (UTC+3) avec des équipes en Europe et au Canada."
   },
   "cta": {
     "work": "projets",
     "cv": "cv"
   },
   "about": {
-    "statement": "9 ans à transformer des exigences complexes en produits qui sortent — et qui tiennent dans le temps.",
-    "body": "Depuis 9 ans, je travaille sur toute la stack, avec de solides racines en PHP et Symfony (7+ ans) et quatre ans de développement front-end en React, TypeScript et Next.js. Je dirige actuellement l'ingénierie PHP/Symfony chez Novity, et j'ai collaboré avec des équipes internationales — Unlocked (NL), Kleap (CH), Ubiweb (CA) — comme ingénieur, tech lead et membre fondateur. Claude Code et Cursor font partie de mon workflow quotidien, et j'attache de l'importance à une architecture propre, à des contrats typés entre le front et le back, et à des produits durables."
+    "statement": "Plus de 9 ans à transformer des besoins complexes en produits qui sortent — et qui tiennent dans le temps.",
+    "body": "Mon cœur de métier, c'est le backend : PHP et Symfony depuis 2017, API Platform, microservices et traitements asynchrones. Chez Ubiweb, j'ai conçu la plateforme Temporal + RoadRunner qui exécute environ 48 000 workflows par jour pour 3 000 établissements.\n\nJe suis tout aussi à l'aise côté front et en Node : React, Next.js et TypeScript chez Kleap et Unlocked, NestJS chez Novity, et une plateforme complète Next.js + Supabase pour Padel Now, une application de tournois de padel reliée à la Fédération Française de Tennis.\n\nChez Kleap, j'ai encadré une équipe de cinq — planification, revues de code, choix d'architecture, reporting au CEO — pendant la migration de 50 000 sites vers Next.js. J'ai travaillé à distance avec des équipes en Suisse, au Canada, aux Pays-Bas et en France. Claude Code et Cursor font partie de mon quotidien, et ce qu'ils produisent passe par les mêmes revues que le reste du code.",
+    "remote": "Freelance, full remote · UTC+3 — je peux suivre les horaires de votre équipe ou travailler en asynchrone avec un livrable quotidien."
   },
   "contact": {
     "title": "Construisons quelque chose qui dure.",

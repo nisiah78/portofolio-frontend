@@ -89,6 +89,15 @@ export const stack: StackCategoryDef[] = [
             },
           },
           {
+            id: "vue",
+            label: "Vue.js",
+            desc: {
+              en: "Front-ends for finance and credit services (Novity).",
+              fr: "Front-ends des services finance et crédit (Novity).",
+              de: "Frontends für Finanz- und Kreditservices (Novity).",
+            },
+          },
+          {
             id: "redux",
             label: "Redux",
             desc: {
@@ -241,6 +250,15 @@ export const stack: StackCategoryDef[] = [
               en: "Structured Node.js APIs with modules, guards and DI.",
               fr: "APIs Node.js structurées : modules, guards et injection de dépendances.",
               de: "Strukturierte Node.js-APIs mit Modulen, Guards und DI.",
+            },
+          },
+          {
+            id: "fastapi",
+            label: "Python / FastAPI",
+            desc: {
+              en: "Python APIs and data scrapers (Padel Now).",
+              fr: "APIs Python et scrapers de données (Padel Now).",
+              de: "Python-APIs und Daten-Scraper (Padel Now).",
             },
           },
           {
@@ -437,6 +455,15 @@ export const stack: StackCategoryDef[] = [
               en: "Relational with geospatial extension.",
               fr: "Relationnel avec extension géospatiale.",
               de: "Relational mit Geo-Erweiterung.",
+            },
+          },
+          {
+            id: "supabase",
+            label: "Supabase",
+            desc: {
+              en: "Postgres with row-level security, edge functions and auth.",
+              fr: "Postgres avec row-level security, edge functions et auth.",
+              de: "Postgres mit Row-Level-Security, Edge Functions und Auth.",
             },
           },
           {

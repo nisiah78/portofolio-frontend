@@ -8,20 +8,21 @@
     "contact": "contact"
   },
   "meta": {
-    "available": "open to fully remote roles & contracts · UTC+3"
+    "available": "open to fully remote freelance & contract work · UTC+3"
   },
   "hero": {
     "eyebrow": "Senior Full Stack Engineer · PHP / Symfony · React / Next.js · TypeScript",
     "tagline": "I take products from data model to production — Symfony and Node.js back-ends, React and Next.js front-ends — for international SaaS teams.",
-    "lead": "I design and build robust, typed, scalable web platforms — from Symfony and PHP back-ends to React and Next.js front-ends. 9 years shipping products with teams across Europe and beyond."
+    "lead": "Senior Full Stack Engineer with 9+ years building SaaS platforms, APIs and distributed systems. Backend first — PHP/Symfony, Node.js/NestJS, Temporal — with React and Next.js on the front, and AI features running in production. I work remotely from Madagascar (UTC+3) with teams in Europe and Canada."
   },
   "cta": {
     "work": "View projects",
     "cv": "Download resume"
   },
   "about": {
-    "statement": "9 years turning complex requirements into products that ship — and keep running.",
-    "body": "For 9 years I've worked across the full stack, with deep roots in PHP and Symfony (7+ years) and four years building front-ends in React, TypeScript and Next.js. I currently lead PHP/Symfony engineering at Novity, and have partnered with international teams — Unlocked (NL), Kleap (CH), Ubiweb (CA) — as engineer, tech lead and founding team member. Claude Code and Cursor are part of my daily workflow, and I care about clean architecture, typed contracts between front and back, and shipping things that last."
+    "statement": "9+ years turning complex requirements into products that ship — and keep running.",
+    "body": "My core is backend engineering: PHP and Symfony since 2017, API Platform, microservices and async processing. At Ubiweb I designed the Temporal + RoadRunner platform that runs about 48,000 workflows a day for 3,000 businesses.\n\nI'm just as comfortable on the front end and in Node: React, Next.js and TypeScript at Kleap and Unlocked, NestJS at Novity, and a full Next.js + Supabase platform for Padel Now, a padel tournament app connected to the French Tennis Federation.\n\nAt Kleap I led a team of five — planning, code reviews, architecture decisions, reporting to the CEO — while we moved 50,000 websites to Next.js. I've worked remotely with teams in Switzerland, Canada, the Netherlands and France. Claude Code and Cursor are part of my daily workflow, and their output goes through the same reviews as any other code.",
+    "remote": "Freelance, fully remote · UTC+3 — I can follow your team's hours or work async with daily deliverables."
   },
   "contact": {
     "title": "Let's build something that lasts.",

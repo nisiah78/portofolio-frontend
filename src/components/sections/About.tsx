@@ -44,8 +44,15 @@ export function About({ dict, locale }: { dict: Dictionary; locale: Locale }) {
             </h2>
           </Reveal>
           <Reveal className="flex flex-col gap-6">
-            <p className="leading-7 text-muted">{dict.about.body}</p>
+            <div className="flex flex-col gap-4">
+              {dict.about.body.split("\n\n").map((paragraph) => (
+                <p key={paragraph.slice(0, 32)} className="leading-7 text-muted">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
             <div className="grid gap-4 sm:grid-cols-2">
+              <Meta label="remote" value={dict.about.remote} className="sm:col-span-2" />
               <Meta label="languages" value={languagesByLocale[locale]} />
               <Meta label="education" value={educationByLocale[locale]} />
               <Meta
