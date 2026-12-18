@@ -91,19 +91,19 @@ export const pieces = {
     {
       comment: "Novity",
       date: { en: "Dec. 2025<br>— Present", fr: "Déc. 2025<br>— En cours", de: "Dez. 2025<br>— heute" },
-      role: { en: "Senior PHP Engineer", fr: "Ingénieur PHP Senior", de: "Senior PHP Engineer" },
+      role: { en: "Senior Full Stack &amp; AI Engineer", fr: "Ingénieur Full Stack &amp; IA Senior", de: "Senior Full Stack &amp; AI Engineer" },
       org: "Novity",
-      meta: { en: "— full-time", fr: "— temps plein", de: "— Vollzeit" },
+      meta: { en: "— Freelance", fr: "— Freelance", de: "— Freelance" },
       desc: {
-        en: "Online platform running the operations of about 10,000 organizations and associations (CRM, accounting, website management).",
-        fr: "Plateforme en ligne qui gère l'activité d'environ 10 000 organisations et associations (CRM, comptabilité, gestion de sites web).",
-        de: "Online-Plattform für den Betrieb von rund 10.000 Organisationen und Vereinen (CRM, Buchhaltung, Website-Verwaltung).",
+        en: "Software for clients across Europe: an all-in-one management platform used by about 10,000 organizations, a credit brokerage platform and other finance products.",
+        fr: "Logiciels pour des clients en Europe : une plateforme de gestion tout-en-un utilisée par environ 10 000 organisations, une plateforme de courtage en crédit et d'autres produits financiers.",
+        de: "Software für Kunden in Europa: eine All-in-one-Verwaltungsplattform für rund 10.000 Organisationen, eine Plattform für Kreditvermittlung und weitere Finanzprodukte.",
       },
       bullets: [
         {
-          en: "Upgraded 2 microservices, the monolith and 4 internal SDKs from PHP 7 to 8 and Symfony 5 to 6/7.",
-          fr: "Migration de 2 microservices, du monolithe et de 4 SDK internes de PHP 7 à 8 et de Symfony 5 à 6/7.",
-          de: "Migration von 2 Microservices, dem Monolithen und 4 internen SDKs von PHP 7 auf 8 und Symfony 5 auf 6/7.",
+          en: "AI-assisted delivery with <strong>Claude Code</strong>: study each need, design the solution and let AI challenge it, build it, then review and validate every deliverable.",
+          fr: "Livraison assistée par IA avec <strong>Claude Code</strong> : étude de chaque besoin, conception challengée par l'IA, développement, puis revue et validation de chaque livrable.",
+          de: "KI-gestützte Umsetzung mit <strong>Claude Code</strong>: Analyse jedes Bedarfs, von der KI hinterfragte Konzeption, Entwicklung, dann Review und Abnahme jedes Ergebnisses.",
         },
         {
           en: "Built a standalone invoicing microservice (NestJS, Next.js, MariaDB) with OCR and legally signed documents.",
@@ -111,17 +111,17 @@ export const pieces = {
           de: "Entwicklung eines eigenständigen Rechnungs-Microservice (NestJS, Next.js, MariaDB) mit OCR und rechtsgültig signierten Dokumenten.",
         },
         {
-          en: "Maintain 7 finance and credit microservices and a monolith across Java/Spring Boot, Symfony and Vue.js.",
-          fr: "Maintenance de 7 microservices finance et crédit et d'un monolithe en Java/Spring Boot, Symfony et Vue.js.",
-          de: "Betreuung von 7 Finanz- und Kredit-Microservices und einem Monolithen mit Java/Spring Boot, Symfony und Vue.js.",
+          en: "Upgraded 2 microservices, a monolith and 4 internal SDKs from PHP 7 to 8 and Symfony 5 to 6/7.",
+          fr: "Migration de 2 microservices, d'un monolithe et de 4 SDK internes de PHP 7 à 8 et de Symfony 5 à 6/7.",
+          de: "Migration von 2 Microservices, einem Monolithen und 4 internen SDKs von PHP 7 auf 8 und Symfony 5 auf 6/7.",
         },
         {
-          en: "Async job monitoring; AI-assisted development guidelines and agentic workflows with <strong>Claude Code</strong>.",
-          fr: "Supervision des traitements asynchrones ; règles de développement assisté par IA et workflows agentiques avec <strong>Claude Code</strong>.",
-          de: "Überwachung asynchroner Jobs; Richtlinien für KI-gestützte Entwicklung und agentische Workflows mit <strong>Claude Code</strong>.",
+          en: "Maintain 7 finance and credit microservices and a monolith (Java/Spring Boot, Symfony, Vue.js); team guidelines for AI-assisted work, enforced by a quality gate.",
+          fr: "Maintenance de 7 microservices finance et crédit et d'un monolithe (Java/Spring Boot, Symfony, Vue.js) ; règles d'équipe pour le travail assisté par IA, contrôlées par une quality gate.",
+          de: "Betreuung von 7 Finanz- und Kredit-Microservices und einem Monolithen (Java/Spring Boot, Symfony, Vue.js); Team-Richtlinien für KI-gestützte Arbeit, abgesichert durch ein Quality Gate.",
         },
       ],
-      stack: "Symfony · NestJS · Next.js · Java/Spring Boot · Vue.js · MySQL · MariaDB · Redis · Docker · AWS S3 · Azure · PHPUnit · PHPStan · Rector",
+      stack: "Python · TypeScript · Next.js · NestJS · Vue.js · Java/Spring Boot · PHP/Symfony · MariaDB/MySQL · Redis · Docker · AWS S3 · Azure · Claude Code",
     },
     {
       comment: "Padel Now",

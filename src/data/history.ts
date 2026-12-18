@@ -15,17 +15,18 @@ export const history: Record<Locale, HistoryEntry[]> = {
   en: [
     {
       period: "Dec 2025 — now",
-      role: "Senior PHP Engineer",
-      org: "Novity — full-time",
+      role: "Senior Full Stack & AI Engineer",
+      org: "Novity — Freelance",
       summary:
-        "All-in-one platform used by about 10,000 organizations and associations: CRM, accounting, website and more.",
+        "Software for clients across Europe: an all-in-one management platform used by about 10,000 organizations, a credit brokerage platform and other finance products.",
       highlights: [
-        "Upgraded 2 microservices, the main monolith and 4 internal Symfony SDKs from PHP 7 to 8 and Symfony 5 to 6/7",
+        "AI-assisted delivery with Claude Code: study each need, design the solution and let AI challenge it, build it, then review and validate every deliverable",
         "Built a standalone invoicing service in NestJS + Next.js + MariaDB, with OCR and legally signed documents",
+        "Upgraded 2 microservices, the main monolith and 4 internal Symfony SDKs from PHP 7 to 8 and Symfony 5 to 6/7",
         "Maintain 7 finance and credit microservices and a monolith across Spring Boot, Symfony and Vue.js",
-        "Monitor and maintain async jobs; set up coding guidelines for AI-assisted work with Claude Code",
+        "Set the team's AI-assisted development guidelines, enforced by a quality gate (PHPUnit, PHPStan, Rector, GrumPHP)",
       ],
-      stack: ["Symfony", "NestJS", "Next.js", "Spring Boot", "MariaDB", "Redis", "Docker"],
+      stack: ["Python", "TypeScript", "Next.js", "NestJS", "Vue.js", "Spring Boot", "Symfony", "Claude Code"],
     },
     {
       period: "Feb 2026 — Jul 2026",
@@ -132,17 +133,18 @@ export const history: Record<Locale, HistoryEntry[]> = {
   fr: [
     {
       period: "déc. 2025 — en cours",
-      role: "Senior PHP Engineer",
-      org: "Novity — temps plein",
+      role: "Senior Full Stack & AI Engineer",
+      org: "Novity — Freelance",
       summary:
-        "Plateforme tout-en-un utilisée par environ 10 000 organisations et associations : CRM, comptabilité, site web et plus.",
+        "Logiciels pour des clients en Europe : une plateforme de gestion tout-en-un utilisée par environ 10 000 organisations, une plateforme de courtage en crédit et d'autres produits financiers.",
       highlights: [
-        "Migration de 2 microservices, du monolithe principal et de 4 SDK Symfony internes de PHP 7 à 8 et de Symfony 5 à 6/7",
+        "Livraison assistée par IA avec Claude Code : étude de chaque besoin, conception challengée par l'IA, développement, puis revue et validation de chaque livrable",
         "Service de facturation autonome en NestJS + Next.js + MariaDB, avec OCR et signature légale des documents",
+        "Migration de 2 microservices, du monolithe principal et de 4 SDK Symfony internes de PHP 7 à 8 et de Symfony 5 à 6/7",
         "Maintenance de 7 microservices finance et crédit et d'un monolithe en Spring Boot, Symfony et Vue.js",
-        "Suivi et maintenance des tâches asynchrones ; règles de développement assisté par IA avec Claude Code",
+        "Règles de développement assisté par IA pour l'équipe, contrôlées par une quality gate (PHPUnit, PHPStan, Rector, GrumPHP)",
       ],
-      stack: ["Symfony", "NestJS", "Next.js", "Spring Boot", "MariaDB", "Redis", "Docker"],
+      stack: ["Python", "TypeScript", "Next.js", "NestJS", "Vue.js", "Spring Boot", "Symfony", "Claude Code"],
     },
     {
       period: "févr. 2026 — juil. 2026",
@@ -249,17 +251,18 @@ export const history: Record<Locale, HistoryEntry[]> = {
   de: [
     {
       period: "Dez. 2025 — heute",
-      role: "Senior PHP Engineer",
-      org: "Novity — Vollzeit",
+      role: "Senior Full Stack & AI Engineer",
+      org: "Novity — Freelance",
       summary:
-        "All-in-one-Plattform für rund 10.000 Organisationen und Vereine: CRM, Buchhaltung, Website und mehr.",
+        "Software für Kunden in Europa: eine All-in-one-Verwaltungsplattform für rund 10.000 Organisationen, eine Plattform für Kreditvermittlung und weitere Finanzprodukte.",
       highlights: [
-        "2 Microservices, den Haupt-Monolithen und 4 interne Symfony-SDKs von PHP 7 auf 8 und Symfony 5 auf 6/7 migriert",
+        "KI-gestützte Umsetzung mit Claude Code: Analyse jedes Bedarfs, von der KI hinterfragte Konzeption, Entwicklung, dann Review und Abnahme jedes Ergebnisses",
         "Eigenständiger Rechnungsservice mit NestJS + Next.js + MariaDB, OCR und rechtsgültig signierten Dokumenten",
+        "2 Microservices, den Haupt-Monolithen und 4 interne Symfony-SDKs von PHP 7 auf 8 und Symfony 5 auf 6/7 migriert",
         "Betreuung von 7 Finanz- und Kredit-Microservices und einem Monolithen mit Spring Boot, Symfony und Vue.js",
-        "Überwachung und Wartung asynchroner Jobs; Richtlinien für KI-gestützte Entwicklung mit Claude Code",
+        "Richtlinien für KI-gestützte Entwicklung im Team, abgesichert durch ein Quality Gate (PHPUnit, PHPStan, Rector, GrumPHP)",
       ],
-      stack: ["Symfony", "NestJS", "Next.js", "Spring Boot", "MariaDB", "Redis", "Docker"],
+      stack: ["Python", "TypeScript", "Next.js", "NestJS", "Vue.js", "Spring Boot", "Symfony", "Claude Code"],
     },
     {
       period: "Feb. 2026 — Juli 2026",
